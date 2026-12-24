@@ -123,7 +123,7 @@ Contributions are welcome! You can:
 - Help with firmware optimization, porting to newer MbedOS versions, or adding
   features
 - Share test results, deployment reports, and real-world feedback
-- Translate documentation
+- Translate documentation 
 
 For major changes, please open an issue first to discuss what you would like to
 change.
